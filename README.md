@@ -17,7 +17,7 @@ I build full-stack web applications where the backend stays solid and the fronte
 | Project | Stack | Live Demo |
 | :--- | :--- | :--- |
 | **ObčanFlow** *(TUKE & Accenture)* — Smart-city municipal issue-tracking platform | Next.js, TypeScript, Tailwind CSS, ServiceNow REST API | [obcanflow.vercel.app](https://obcanflow.vercel.app) |
-| **BUC Project** — Bilingual (UA/EN) e-commerce storefront with multi-currency & Admin Panel | Next.js, TypeScript, PostgreSQL, Prisma, Docker | [bucreative.com.ua](https://bucreative.com.ua) |
+| **BUC Project** — Bilingual (UA/EN) e-commerce storefront with multi-currency & Admin Panel | Next.js, TypeScript, PostgreSQL, Prisma, Docker | [bucreative.com.ua](https://dev.bucreative.com.ua) |
 | **GlamPick** — Hospitality booking engine with seasonal pricing, availability buffers & Jest tests | NestJS, Next.js, PostgreSQL, Prisma, Jest | [glampick.zhovtok.work](https://glampick.zhovtok.work) |
 | **VoytArt Gallery** — Interactive art platform with scroll-scrub canvas tour & Admin CMS | Next.js, TypeScript, GSAP, Lenis, Cloudinary | [voytart.com](https://voytart.com) |
 
